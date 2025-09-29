@@ -1,0 +1,7 @@
+/* Node có tag #hub */
+.graph-view.node.tag-hub {
+  r: 20px !important;
+  fill: gold !important;
+  stroke: black !important;
+  stroke-width: 2px !important;
+}

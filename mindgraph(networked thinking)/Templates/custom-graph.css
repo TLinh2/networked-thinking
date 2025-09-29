@@ -1,0 +1,7 @@
+/* Node của các note có tag #hub sẽ to và nổi bật */
+.graph-view.node.tag-hub {
+  r: 50px !important;     /* kích thước node */
+  fill: gold !important;  /* màu vàng cho dễ thấy */
+  stroke: black !important;
+  stroke-width: 2px !important;
+}

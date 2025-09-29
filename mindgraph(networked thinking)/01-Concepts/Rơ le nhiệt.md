@@ -1,0 +1,2 @@
+Rơ le nhiệt hơi khác so với cầu chì nhiệt, nó hoạt động như một công tắc, đồng nghĩa với việc có thể **tái sử dụng nhiều lần**. 
+Ứng dụng trong **nồi cơm điện** là phổ biến, khi cơm chín, rơ le nhiệt tự ngắt điện.

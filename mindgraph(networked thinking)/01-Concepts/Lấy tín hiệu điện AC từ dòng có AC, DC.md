@@ -1,0 +1,3 @@
+
+Lấy tín hiệu điện AC từ dòng có AC, DC là một trong những ứng dụng của tụ điện.
+Việc tách này xuất hiện trong tình huống tổng đài điện thoại bàn phải lấy tín hiệu điện **AC** ra khỏi dòng có cả AC, DC. Vậy nếu sử dụng tụ điện - một thứ giúp **lưu trữ** dòng điện DC, thì chẳng khác nào đặt một *cục đá lớn* để cản dòng nước DC. Nhờ vậy mà họ có thể lấy tín hiệu AC (như giọng nói) ra khỏi dòng và phân tích.

@@ -1,0 +1,86 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#types-of-ML  ",
+      "color": {
+        "a": 1,
+        "rgb": 2267990
+      }
+    },
+    {
+      "query": "tag:#deep-learning  ",
+      "color": {
+        "a": 1,
+        "rgb": 11261532
+      }
+    },
+    {
+      "query": "tag:#hub/machine-learning  ",
+      "color": {
+        "a": 1,
+        "rgb": 2263842
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Lịch sử (History)\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 139
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Kinh tế (Economics)\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4592129
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Triết học\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 4915330
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Vật Lý (Physics)\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 16747527
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Hóa học\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14329120
+      }
+    },
+    {
+      "query": "path:\"Self-Learning/Sinh học\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 15482068
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -2.7,
+  "nodeSizeMultiplier": 0.960810810810811,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.458419958419958,
+  "repelStrength": 13.5758835758836,
+  "linkStrength": 0.6995841995842,
+  "linkDistance": 146,
+  "scale": 0.4078055310727725,
+  "close": false
+}

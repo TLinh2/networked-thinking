@@ -1,0 +1,1 @@
+[[KMP (Knutt-Morris-Pratt)]]

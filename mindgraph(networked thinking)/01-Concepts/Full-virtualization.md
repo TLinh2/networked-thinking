@@ -1,0 +1,3 @@
+In full-virtualization, the guest OS does not know it is living in fake hardware that shared the same with the other guest OSes.  Imagine that a building has 3 floors, each floor was occupied by one guest OS. The hypervisor manage all of these. So the guest OS does not know it is being tricked, and think the floor is totally being occupied by just itself.
+
+Each time it needs something privileged instruction like full 
