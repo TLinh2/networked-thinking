@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 Just think about it, how can machine learning models can be trained and be put into production. 
 - First it can be trained one time and forever. We will use that and no need to update. This process can be done **offline**. And unfortunately, when **more and more new data** come in, that model will be **outdated** and **no longer predict accurately**. This is called *data drift* or *model rot*.
 	How can we fix this? 

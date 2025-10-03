@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 Imagine you are an interviewer in a concert and want to find the answer whether attendee like it ot not. The concert has 1000 people, and of course, you maximum can interview 100 of them.
 What do you do? Pick **random**, or **50/50 males and females**.
 The answer is clearly, 50/50 males and females. That's called **stratified sampling**.

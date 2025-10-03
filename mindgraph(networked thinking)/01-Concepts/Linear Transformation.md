@@ -22,7 +22,7 @@ And, they combine two basis vectors into $$
 -2 & 4
 \end{bmatrix}
 $$
-This is called a [[Matrix]].
+This is called a **Matrix**.
 In general,
 $$
 L(\vec{v})=

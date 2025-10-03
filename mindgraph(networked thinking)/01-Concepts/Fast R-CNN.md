@@ -1,4 +1,10 @@
-#R-CNN-family 
+---
+cssclasses:
+  - machine-learning
+---
+
+
+
 Fast R-CNN is a varitation of R-CNN, was born in **2015**. The difference of them will look like this
 ![[Fast R-CNN.jpg]]
 
@@ -31,3 +37,6 @@ Image → CNN → Feature Map → Region Proposals → RoI Pooling → FC → So
 5. **Two outputs per RoI (multitask head):**
     - **Classification branch:** softmax → probability of object classes (including background).
     - **Bounding box regression branch:** predict **offsets** to refine box coordinates.
+
+
+**Tag**: #R-CNN-family 

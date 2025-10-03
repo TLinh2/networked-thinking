@@ -1,10 +1,12 @@
 ---
 aliases:
   - Lịch sử
+cssclasses:
+  - history
 ---
 
 [[History of Numbers]]
-[[Các nền văn minh]]
+[[8 civilizations]]
 [[Almanach]]
 
 

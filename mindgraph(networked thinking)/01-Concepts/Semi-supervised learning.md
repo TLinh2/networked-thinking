@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 **Semi-supervised learning**(*pseudo-labeling*) is that when we train on a dataset that has a small amount of data is labeled, others are not. So the model try to leverage both of them.
 For example:
 	We have a dataset containing 1000 images:

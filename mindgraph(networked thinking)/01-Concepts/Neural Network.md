@@ -1,6 +1,8 @@
 ---
 aliases:
   - NN
+cssclasses:
+  - machine-learning
 ---
 
 
@@ -70,6 +72,8 @@ Because it needs **activation function.**
 **Notes**, activation function appears on **all** hidden layers.
 
 
+#### Disadvantages
+There are too many [[Free parameters]], which are not important that we feed to neural networks. Making it more slowly.
 
 
 ### Related

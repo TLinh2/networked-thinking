@@ -1,3 +1,7 @@
+---
+cssclasses:
+  - machine-learning
+---
 
 
 > But, how can machine learning models be trained and deploy in real project?
@@ -47,7 +51,12 @@ Ví dụ: ảnh **chó** bị gán nhãn **mèo** → mô hình có thể học 
 |**Semi-supervised**|Dùng nhãn + dữ liệu không nhãn|Giảm phụ thuộc vào nhãn, noise ít ảnh hưởng|
 |**Self-supervised**|Tạo nhãn từ dữ liệu chính nó (pretext task)|Representation ổn định, chống chịu với label noise khi fine-tune|
 
-
+### Activation function
+**Activation function** is a function that squash or scale value to a specific range,
+	- [[Tanh]] (-1, 1)
+	- ReLU (0, infinitive)
+	- softmax, sigmoid (0, 1) ([[Sigmoid]], [[Softmax]])
+And because of that, it is **non-linear**.
 
 ### Types of Machine Learning
 [[Self-supervised learning]]
@@ -64,7 +73,7 @@ Ví dụ: ảnh **chó** bị gán nhãn **mèo** → mô hình có thể học 
 ### Related Concepts
 [[Dataset]]
 [[Libraries]]
-[[Activation function]]
 
 
-**Tag**: #hub/machine-learning  
+
+**Tag**: #machine-learning  

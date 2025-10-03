@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 For example:
 	We need to have an algorithm that it can classify animals. Of course, with labeled data, we can give it to a supervised learning model and we just care about how to optimize it to fit that data.
 	But, there is a problem.

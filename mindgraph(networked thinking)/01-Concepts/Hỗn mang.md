@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Người Trung Quốc cho rằng, vũ trụ trước đây không có trời, không có đất, không có gì cả mà chỉ có hỗn mang.
 
 Hỗn mang tựa như một làn sương trắng lan tỏa khắp mọi nơi. Không màu, không mùi, không vị, không thể cảm nhận. 

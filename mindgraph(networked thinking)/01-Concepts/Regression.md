@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 > Where does the name "regression" come from?
 
 **Regression** mean that a **situation** which things get **worse** than better.

@@ -1,5 +1,4 @@
-> Ram (bộ nhớ chính) là gì?
-
+[[Graphics Processing Unit]]
 [[RAM]]
 [[Disk]]
 [[Data-intensive]]

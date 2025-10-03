@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Trong tâm tưởng của người Trung Hoa cổ đại thì thần tiên chẳng làm gì cả, chỉ có sức mạnh phi thường, bất tử và sống một cuộc sống tiêu dao tự tại. Thậm chí không can thiệp đến đời sống của con người. Mà con người có thể tu luyện thành tiên được. Thế nên kẻ tu tiên đời nào cũng có.
 
 Khi chết đi, con người sẽ biến thành hồn ma. 

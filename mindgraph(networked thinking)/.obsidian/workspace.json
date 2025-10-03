@@ -8,107 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b72bb37ee97488b8",
+            "id": "5d4d4237b2e9caca",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "graph",
               "state": {},
               "pinned": true,
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "5b8137dfee350775",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Cloud Services Models.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cloud Services Models"
-            }
-          },
-          {
-            "id": "2cf46c843d6ab86e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Selective Search.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Selective Search"
-            }
-          },
-          {
-            "id": "09070436661bf899",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Cloud Computing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Cloud Computing"
-            }
-          },
-          {
-            "id": "bbb17b2caf0d28ea",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Data preprocessing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Data preprocessing"
-            }
-          },
-          {
-            "id": "33bf61afeb431767",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Scikit-learn.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Scikit-learn"
-            }
-          },
-          {
-            "id": "0b76b8f1947d4689",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Concepts/Pandas.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pandas"
-            }
-          },
-          {
-            "id": "c4282c21d8f17b8b",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
@@ -145,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#types-of-ML",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -170,7 +76,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 317.5041847229004
+    "width": 317.5041847229004,
+    "collapsed": true
   },
   "right": {
     "id": "8d0c73fda479a97b",
@@ -255,58 +162,56 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "juggl:Juggl global graph": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "b72bb37ee97488b8",
+  "active": "5d4d4237b2e9caca",
   "lastOpenFiles": [
-    "01-Concepts/Virtualization.md",
-    "01-Concepts/Cloud Computing.md",
-    "01-Concepts/Cloud Services Models.md",
-    "01-Concepts/Utility computing.md",
-    "01-Concepts/Selective Search.md",
-    "01-Concepts/Data preprocessing.md",
-    "01-Concepts/Scikit-learn.md",
-    "01-Concepts/Pandas.md",
-    "01-Concepts/Batch and Online Learning.md",
-    "01-Concepts/AlexNet.md",
-    "01-Concepts/Algebraic.md",
-    "01-Concepts/History.md",
-    "01-Concepts/Mathematics.md",
-    "00-Inbox/History of Numbers.md",
-    "01-Concepts/Phục Hy.md",
-    "01-Concepts/Số học.md",
+    "Aristotle.md",
+    "01-Concepts/Neocognitron.md",
+    "OverFeat.md",
+    "01-Concepts/Matrix.md",
+    "01-Concepts/Diagonal Matrix.md",
+    "Image Pyramid.md",
+    "Feature Pyramid.md",
+    "attachments/feature-pyramid.png",
+    "attachments/feature-pyramid.png",
+    "01-Concepts/LeNet.md",
+    "01-Concepts/Fast R-CNN.md",
     "01-Concepts/Region based CNN.md",
+    "00-Inbox/If-then connective.md",
+    "01-Concepts/Logic & Reasoning.md",
+    "attachments/image-pyramid.png",
+    "attachments/image-pyramid.png",
+    "00-Inbox/Trực giác.md",
+    "00-Inbox/Bản năng.md",
+    "01-Concepts/Inverse Transformation.md",
+    "01-Concepts/Identity matrix.md",
+    "attachments/diagonal-matrix.png",
+    "03-Projects/LeNet paper/LeNet paper.md",
+    "00-Inbox/Inductive bias.md",
+    "01-Concepts/Translation invariance.md",
+    "01-Concepts/Shift variance.md",
+    "03-Projects/LeNet paper/Connectionist.md",
     "01-Concepts/Convolutional Neural Network.md",
+    "01-Concepts/AlexNet.md",
+    "01-Concepts/Neural Network.md",
     "01-Concepts/Machine Learning.md",
-    "Deep Learning.md",
-    "01-Concepts/Reinforcement Learning.md",
-    "01-Concepts/Semi-supervised learning.md",
-    "01-Concepts/Self-supervised learning.md",
-    "01-Concepts/Electricity.md",
-    "Traditional Machine Learning.md",
-    "01-Concepts/Philosophy.md",
+    "03-Projects/Triết học Mác Lênin/desktop.ini",
+    "03-Projects/Triết học Mác Lênin",
+    "03-Projects/LeNet paper",
+    "attachments/relu.png",
+    "attachments/solar-eclipse.png",
+    "attachments/tanh.png",
+    "attachments/sigmoid.png",
+    "Pasted image 20250930155028.png",
+    "Untitled.base",
+    "attachments/null-space-no-eigenvector.mp4",
+    "attachments/null-space.mp4",
     "Templates/custom-graph.css",
     "Templates/a",
     "Self-Learning/structure(no-file-included).txt",
     "Self-Learning/structure.txt",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge/Top-5 error",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge/Top-1 error/cat.png",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge/Top-1 error/desktop.ini",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge/Top-1 error",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge/Top-1 error/multi-animals.png",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Dataset/Dataset Benchmark/(ILSVRC) - ImageNet Large Scale Visual Recognition Challenge",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Deep learning/(CNN) Convolutional Neural Network/Alexnet",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Machine Learning model/SVM (Support Vector machine)",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Deep learning/(CNN) Convolutional Neural Network/CNN architecture/LeNet/Neocognitron/neocognitron.png",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Deep learning/R-CNN (Region based CNN)/Fast R-CNN/RoI Pooling/roi-pooling.png",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Deep learning/R-CNN (Region based CNN)/Fast R-CNN/Fast R-CNN.jpg",
-    "Pasted image 20250925105501.png",
-    "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Deep learning/(CNN) Convolutional Neural Network/Convolutional Feature map/convolutional-feature-map.png",
-    "attachments/phan-biet-xe-o-to(2).png",
-    "Self-Learning/Xã hội/Ô tô/phan-biet-xe-o-to(2).png",
-    "Self-Learning/Xã hội/Ô tô/phan-biet-xe-o-to.png",
     "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Supervised learning/Untitled.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas"

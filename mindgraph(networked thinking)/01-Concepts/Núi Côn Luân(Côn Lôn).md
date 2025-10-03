@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Núi **Côn Luân** là một trong **8 cây cột chống trời**, giúp cho bầu trời không sụp đổ xuống mặt đất. 
 Ngoài ra, nơi đây còn là thành trì của các **vị thần tiên** (giống với đỉnh Olympus của các thần thoại Hy Lạp), bao gồm 5 tòa thành và 12 tòa cung điện.
 

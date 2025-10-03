@@ -1,5 +1,10 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 [[Neural Network]]
 [[Recurrent Neural Network]]
 [[Convolutional Neural Network]]
 
-#deep-learning #hub/machine-learning  
+#deep-learning #machine-learning  

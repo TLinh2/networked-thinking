@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": true,
   "showAttachments": false,
@@ -8,28 +8,14 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "tag:#types-of-ML  ",
+      "query": "[\"cssclasses\":machine-learning]",
       "color": {
         "a": 1,
-        "rgb": 2267990
+        "rgb": 13546284
       }
     },
     {
-      "query": "tag:#deep-learning  ",
-      "color": {
-        "a": 1,
-        "rgb": 11261532
-      }
-    },
-    {
-      "query": "tag:#hub/machine-learning  ",
-      "color": {
-        "a": 1,
-        "rgb": 2263842
-      }
-    },
-    {
-      "query": "path:\"Self-Learning/Lịch sử (History)\"  ",
+      "query": "[\"cssclasses\":history]",
       "color": {
         "a": 1,
         "rgb": 139
@@ -50,13 +36,6 @@
       }
     },
     {
-      "query": "path:\"Self-Learning/Vật Lý (Physics)\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 16747527
-      }
-    },
-    {
       "query": "path:\"Self-Learning/Hóa học\"  ",
       "color": {
         "a": 1,
@@ -64,10 +43,10 @@
       }
     },
     {
-      "query": "path:\"Self-Learning/Sinh học\"  ",
+      "query": "path:\"03-Projects/LeNet paper\"  ",
       "color": {
         "a": 1,
-        "rgb": 15482068
+        "rgb": 6073814
       }
     }
   ],
@@ -76,11 +55,11 @@
   "textFadeMultiplier": -2.7,
   "nodeSizeMultiplier": 0.960810810810811,
   "lineSizeMultiplier": 1,
-  "collapse-forces": false,
+  "collapse-forces": true,
   "centerStrength": 0.458419958419958,
   "repelStrength": 13.5758835758836,
-  "linkStrength": 0.6995841995842,
+  "linkStrength": 0.562370062370062,
   "linkDistance": 146,
-  "scale": 0.4078055310727725,
-  "close": false
+  "scale": 0.1166089157945955,
+  "close": true
 }

@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 When we evaluate a model for a task containing million of images and 1000 classes like **ImageNet dataset**, we must have some ways for it. 
 There are two types,
 - Top-1 error.

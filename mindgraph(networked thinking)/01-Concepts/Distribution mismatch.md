@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 **Distribution mismatch** is that when the dataset the model has learned is so much **different** in the real world.
 For example, a model classifies flowers,
 	You train this model and its performance is very well, with the 4k dataset images.

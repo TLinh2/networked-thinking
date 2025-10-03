@@ -1,6 +1,8 @@
 ---
 aliases:
   - Nguồn gốc của số
+cssclasses:
+  - history
 ---
 
 

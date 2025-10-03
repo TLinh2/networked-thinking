@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 Data snooping bias is the case when you leak the test data or future data. And make the model too optimistic. Thus, it performs poorly on real-world data.
 
 It happens when:

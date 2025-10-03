@@ -1,6 +1,8 @@
 ---
 aliases:
   - RNN
+cssclasses:
+  - machine-learning
 ---
 
 If [[Neural Network]] is

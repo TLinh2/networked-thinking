@@ -1,4 +1,3 @@
-[[Linear Transformation]]
 A matrix, basically is **composition** of some **vectors**.
 For example,
 	$\vec{v_1}\begin{bmatrix}0 \\ 1\end{bmatrix}$ and $\vec{v_2}\begin{bmatrix}2 \\ 0\end{bmatrix}$ combined and made the matrix $\begin{bmatrix}0 & 2 \\1 & 0\end{bmatrix}$.
@@ -27,3 +26,6 @@ What does it mean?
 $\begin{bmatrix}0 & 2 \\1 & 0\end{bmatrix}$ has a rank of 2,
 But $\begin{bmatrix}0 & 2 \\0 & 1\end{bmatrix}$ has a rank of 1, why?
 [[Rank of Matrices]]
+
+
+[[Diagonal Matrix]]

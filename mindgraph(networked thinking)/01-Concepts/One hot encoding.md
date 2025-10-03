@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 One-hot encoding is a method to deal with data. It encodes **categorical** data into **numerical representations**.  
 For example, suppose we have a feature called _Location_:
 - Hue

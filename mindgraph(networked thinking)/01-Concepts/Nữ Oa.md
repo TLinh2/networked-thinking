@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Nhắc đến nguồn gốc loài người theo quan niệm người Trung Hoa, là nhắc đến hình tượng **Nữ Oa** **vá** trời, **sáng tạo** loài người và cả hôn nhân
 Nữ Oa được tương truyền là đầu người mình rắn. 
 ![[nu-oa.png]]
@@ -22,3 +27,10 @@ Chính vì tuổi thọ con người có hạn, đất sét tạo ra rồi cũng
 
 #### Kết cuộc của Nữ Oa
 Nữ Oa sau khi vá trời thì ngồi xe sấm của Ứng Long để bay lên tầng cao nhất là tầng thứ 9 (Cửu Trùng Thiên) với mục đích là báo cáo cho Thiên Đế về những việc đã làm, và về sau thì bà sống ở đây.
+
+
+
+### Related
+[[Phục Hy]],
+
+**Tag**: 

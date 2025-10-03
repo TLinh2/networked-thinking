@@ -1,3 +1,7 @@
+---
+cssclasses:
+  - history
+---
 
 Phục Hy là **1** trong **5** vị Thiên đế cai quản thế giới theo quan niệm của người Trung Quốc. 
 Ông là vị **Thiên đế phương đông**.

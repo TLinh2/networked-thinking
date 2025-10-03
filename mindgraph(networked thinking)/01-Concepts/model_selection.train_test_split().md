@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 **Split** *array* or *matrices* into random test and train subsets.
 
 sklearn.***model_selection***.***train_test_split***(

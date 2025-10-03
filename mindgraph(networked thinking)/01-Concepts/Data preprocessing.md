@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 [[One hot encoding]]
 [[Labeling]]
 [[Stratified sampling]]

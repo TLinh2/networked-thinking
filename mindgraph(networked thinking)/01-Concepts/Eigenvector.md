@@ -1,4 +1,4 @@
-When we apply a linear transformation to a space, the vector that only gets scaled but still remains on its line called **eigenvector**.
+When we apply a [[Linear transformation]] to a space, the vector that only gets scaled but still remains on its line called **eigenvector**.
 
 ![[eigenvector-eigenvalue.mp4]]
 
@@ -12,3 +12,8 @@ $$
 (A - \lambda I)\vec{v} = \vec{0}
 $$
 
+
+**Note**: Over the real numbers ($R$), not all linear transformations have eigenvectors.
+For example,
+![[null-space-no-eigenvector.mp4]]
+In this case, we cannot find [[Eigenvalue]].

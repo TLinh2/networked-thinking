@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Trong dân gian Trung Quốc, Bàn Cổ được khai sinh từ một quả **trứng** mang tên **Hỗn Mang**. Chính vì Bàn Cổ sinh trường trong Hỗn mang 1 vạn 8 ngàn năm. Trở nên to lớn đến mức không thể chứa nổi nên Hỗn mang đã nổ tung thành khí **dương** và khí **âm**.
 
 Khí dương bay lên thành trời, khí âm lắng xuống thành đất.

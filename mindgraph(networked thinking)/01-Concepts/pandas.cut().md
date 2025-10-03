@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 pandas.cut(_x_, _bins_, _right=True_, _labels=None_, _retbins=False_, _precision=3_, _include_lowest=False_, _duplicates='raise'_, _ordered=True_)
 **Bin** values into discrete intervals.
 or

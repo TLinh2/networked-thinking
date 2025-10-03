@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 Ordinal data is a kind of labeling. 
 For example,
 - Hue : 1

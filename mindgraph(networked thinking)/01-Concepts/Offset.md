@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 To put it simple, offset of a bounding box is how much we shift the bounding box (model predicts) to the real bounding box (**ground truth**).
 
 🔹 **Offset Formula (R-CNN family)**

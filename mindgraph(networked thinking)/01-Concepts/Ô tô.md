@@ -10,7 +10,6 @@
 [[Sedan]] trên cùng, [[Hatchback]] dưới cùng, [[Station wagon]] ở giữa.
 
 
-![[Self-Learning/Xã hội/Ô tô/phan-biet-xe-o-to.png]]
 ![[phan-biet-xe-o-to(2).png]]
 
 

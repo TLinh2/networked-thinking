@@ -1,3 +1,9 @@
+---
+cssclasses:
+  - history
+---
+
+
 Truyền thuyết Trung Hoa cho rằng, con người ai cũng đều phải có 9 khiếu (lỗ), và đây là nơi để giao tiếp, kết nối vưới thế giới bên ngoài. Bao gồm:
 1. Mắt (2)
 2. Tai (2)

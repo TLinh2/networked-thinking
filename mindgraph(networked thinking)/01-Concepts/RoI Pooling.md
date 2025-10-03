@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 To put it simply, RoI Pooling is just max or average pooling layer, but whatever the size input is, it will return a fixed size output as you want.
 
 > How it works?

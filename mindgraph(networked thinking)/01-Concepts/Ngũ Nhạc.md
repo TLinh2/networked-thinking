@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - history
+---
+
 Ngũ Nhạc là 5 ngọn núi rất nổi tiếng của Trung Quốc. Bao gồm,
 1. **Đông Nhạc(Thái Sơn)**
 	Vị trí : Sơn Đông

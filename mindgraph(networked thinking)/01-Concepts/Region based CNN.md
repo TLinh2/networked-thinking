@@ -1,6 +1,8 @@
 ---
 aliases:
   - R-CNN
+cssclasses:
+  - machine-learning
 ---
 
 
@@ -35,4 +37,4 @@ Traditional method use sliding window to across the image to detect objects. But
 
 
 
-**Tag**: #R-CNN-family #deep-learning 
+**Tag**: #R-CNN-family #deep-learning #CNN-evolution 

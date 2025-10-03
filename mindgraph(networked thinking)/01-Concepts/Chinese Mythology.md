@@ -1,6 +1,12 @@
+---
+cssclasses:
+  - history
+---
+
 [[Con người đều có 9 khiếu]]
 
-[[Tạo ra thế giới]]
+### Tạo ra thế giới
+Ban đầu là quả trứng [[Hỗn mang]], quả trứng sau đó nở ra [[Bàn Cổ]].
 
 
 [[Quan niệm về cái chết]]
@@ -17,3 +23,7 @@ Trong thần thoại Trung Hoa, có 5 vị Thiên Đế cai quản
 - Thiên đế phương Tây Thiếu Hạo
 - Thiên đế phương Bắc Chuyên Húc
 - Thiên đé trung tâm Hoàng đế
+
+
+### Related
+[[Ngũ Nhạc]],

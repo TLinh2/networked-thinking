@@ -1,6 +1,8 @@
 ---
 aliases:
   - SVM
+cssclasses:
+  - machine-learning
 ---
 
 
