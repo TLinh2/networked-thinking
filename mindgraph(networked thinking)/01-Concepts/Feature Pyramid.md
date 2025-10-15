@@ -4,7 +4,7 @@ cssclasses:
 ---
 
 ![[feature-pyramid.png]]
-This is an improvement for image pyramid. 
+This is an improvement for **image pyramid**. 
 But here is how it works.
 
 #### Pipeline

@@ -4,6 +4,11 @@ And a transformation which is regarded as linear transformation when :
 - Origin remains fixed.
 ![[linear-transformation.png]]
 
+We can say,
+A transformation T is said to be linear if the following two properties are true for any scalar $k$, and any input vectors $\vec{u}$ and $\vec{v}$.
+1. $T(k\vec{v}) = kT(\vec{v})$
+2. $T(\vec{u} + \vec{v}) = T(\vec{u}) + T(\vec{v})$
+
 For example, remember when define a vector $\vec{v}\begin{bmatrix}1 \\ 2\end{bmatrix}$ . What does it mean?
 It means $\vec{v}=1.\begin{bmatrix}1 \\ 0\end{bmatrix}+2.\begin{bmatrix}0 \\ 1\end{bmatrix}$ since we take $\begin{bmatrix}1 \\ 0\end{bmatrix}$ and $\begin{bmatrix}0 \\ 1\end{bmatrix}$ as two basis vector in 2d dimensional space.
 If for some reasons, you don't like these basis vectors anymore, and now new vectors are,
@@ -34,3 +39,9 @@ L(\vec{v})=
 =x.\begin{bmatrix}1 \\ -2\end{bmatrix}+y.\begin{bmatrix}3 \\ 4\end{bmatrix}
 $$
 We can plug any old positions(x, y) into this formula and get the new postions in the new space.
+
+
+
+
+---
+**Tag**: 

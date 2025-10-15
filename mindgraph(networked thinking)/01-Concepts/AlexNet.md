@@ -2,6 +2,7 @@
 cssclasses:
   - machine-learning
 ---
+AlexNet was used for **classification**.
 ### Overview
 **AlexNet**, introduced in 2012 when it won the ImageNet challenge, marked a big milestone where CNNs prevailed.
 And, it was developed by **Alex Krizhevsky** in collaboration with **Ilya Sutskever** and his Ph.D. advisor [[Geoffrey Hinton]] at the [University of Toronto](https://en.wikipedia.org/wiki/University_of_Toronto "University of Toronto")
@@ -24,7 +25,7 @@ There are a few factors that made **AlexNet** a true breakthrough,
 -> **NOT** 3 convolutional layers that made AlexNet became a big breakthrough (jump 11% top-5 error), these **factors** did.
 
 ### Related
-[[Deep Learning]],
+
 
 
 **Tag**: #deep-learning #CNN-evolution 

@@ -77,7 +77,6 @@ There are too many [[Free parameters]], which are not important that we feed to 
 
 
 ### Related
-[[Machine Learning]],
 [[Deep Learning]],
 
 

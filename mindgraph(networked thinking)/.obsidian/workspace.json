@@ -18,6 +18,48 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "7495df3e6d51071d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/OverFeat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OverFeat"
+            }
+          },
+          {
+            "id": "11595e75070382db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/Neural Network.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Neural Network"
+            }
+          },
+          {
+            "id": "6aeee547b2c317d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/AlexNet.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AlexNet"
+            }
           }
         ]
       }
@@ -167,53 +209,54 @@
   },
   "active": "5d4d4237b2e9caca",
   "lastOpenFiles": [
-    "Aristotle.md",
-    "01-Concepts/Neocognitron.md",
-    "OverFeat.md",
-    "01-Concepts/Matrix.md",
-    "01-Concepts/Diagonal Matrix.md",
-    "Image Pyramid.md",
-    "Feature Pyramid.md",
-    "attachments/feature-pyramid.png",
-    "attachments/feature-pyramid.png",
-    "01-Concepts/LeNet.md",
-    "01-Concepts/Fast R-CNN.md",
-    "01-Concepts/Region based CNN.md",
-    "00-Inbox/If-then connective.md",
-    "01-Concepts/Logic & Reasoning.md",
-    "attachments/image-pyramid.png",
-    "attachments/image-pyramid.png",
-    "00-Inbox/Trực giác.md",
-    "00-Inbox/Bản năng.md",
-    "01-Concepts/Inverse Transformation.md",
-    "01-Concepts/Identity matrix.md",
-    "attachments/diagonal-matrix.png",
-    "03-Projects/LeNet paper/LeNet paper.md",
-    "00-Inbox/Inductive bias.md",
-    "01-Concepts/Translation invariance.md",
-    "01-Concepts/Shift variance.md",
-    "03-Projects/LeNet paper/Connectionist.md",
-    "01-Concepts/Convolutional Neural Network.md",
+    "01-Concepts/OverFeat.md",
     "01-Concepts/AlexNet.md",
+    "03-Projects/LeNet paper/Connectionist.md",
     "01-Concepts/Neural Network.md",
-    "01-Concepts/Machine Learning.md",
+    "01-Concepts/Feature Pyramid.md",
+    "01-Concepts/Image Pyramid.md",
+    "01-Concepts/Locality.md",
+    "01-Concepts/LeNet.md",
+    "01-Concepts/Convolutional Neural Network.md",
+    "Determinant.md",
+    "02-People/Aristotle.md",
+    "02-People/Plato.md",
+    "Academy.md",
+    "academy.png",
+    "01-Concepts/Cramer's rule.md",
+    "01-Concepts/Linear Transformation.md",
+    "01-Concepts/Determinant.md",
+    "01-Concepts/Dot product.md",
     "03-Projects/Triết học Mác Lênin/desktop.ini",
+    "03-Projects/LeNet paper/desktop.ini",
+    "01-Concepts/Linear Algebra.md",
+    "Templates/desktop.ini",
+    "01-Concepts/Mathematics.md",
+    "01-Concepts/Identity.md",
+    "01-Concepts/Algebraic.md",
+    "01-Concepts/Contradictions.md",
+    "Intersection over Union.md",
+    "01-Concepts/Statement.md",
+    "01-Concepts/Deduction(Suy diễn).md",
+    "IoU-formula.png",
+    "IoU.png",
+    "IoU.png",
+    "Untitled.canvas",
+    "01-Concepts/Polar.md",
+    "attachments/amazon-rainforest.png",
+    "attachments/earth-orbit.mp4",
+    "attachments/Unconfirmed 517451.crdownload",
+    "attachments/axial-tilt.png",
+    "attachments/climate-zones.png",
+    "Pasted image 20251004231407.png",
+    "attachments/moon.png",
+    "attachments/feature-pyramid.png",
     "03-Projects/Triết học Mác Lênin",
     "03-Projects/LeNet paper",
-    "attachments/relu.png",
-    "attachments/solar-eclipse.png",
-    "attachments/tanh.png",
-    "attachments/sigmoid.png",
-    "Pasted image 20250930155028.png",
     "Untitled.base",
     "attachments/null-space-no-eigenvector.mp4",
     "attachments/null-space.mp4",
-    "Templates/custom-graph.css",
-    "Templates/a",
-    "Self-Learning/structure(no-file-included).txt",
-    "Self-Learning/structure.txt",
     "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Supervised learning/Untitled.canvas",
-    "Untitled 1.canvas",
-    "Untitled.canvas"
+    "Untitled 1.canvas"
   ]
 }

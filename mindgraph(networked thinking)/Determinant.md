@@ -33,3 +33,8 @@ $\det \begin{bmatrix} a & c \\ b & d \end{bmatrix} = ad - bc$
 > Why do we have this formula? Where does it come from? Why **a** have to multiply with **d** and have to "**- bc**"?
 
 ![[determinant-proof.png]]
+
+
+
+---
+**Tag**: 

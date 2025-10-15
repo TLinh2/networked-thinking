@@ -9,7 +9,7 @@ Theo ghi chép, khoảng 805 xuất hiện lịch thư. Mỗi cuốn này đều
 
 
 Related,
-[[History|Lịch sử]]
+[[Almanach]]
 
 
 **Tag**: 

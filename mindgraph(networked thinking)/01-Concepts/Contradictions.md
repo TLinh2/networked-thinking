@@ -1,4 +1,4 @@
-A statement in _propositional logic_ that is true under _all possible truth assignments_, is called **Contradictions**.
+A statement in _propositional logic_ that is false under _all possible truth assignments_, is called **Contradictions**.
 For example, 
 	$P \land \neg P$
 

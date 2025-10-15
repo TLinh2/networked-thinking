@@ -65,5 +65,8 @@ $$\frac{\det\!\Bigg(\begin{bmatrix}x_A & 0 \\ y_A & 1\end{bmatrix}\Bigg))}{\det\
 => $x_A=2\text{ and }y_A=1$
 
 
-Related : 
+#### Related : 
 [[Determinant]],
+
+---
+**Tag**: #linear-algebra 
