@@ -1,7 +1,8 @@
 [[Linear Algebra]]
-[[Algebraic]]
 [[Logic & Reasoning]]
 [[Sets]]
+
+[[Tổng bình phương 2 cạnh góc vuông bằng cạnh huyền]] 
 
 
 ---
@@ -16,3 +17,5 @@
 ---
 
 **Tag**: #hub 
+
+
