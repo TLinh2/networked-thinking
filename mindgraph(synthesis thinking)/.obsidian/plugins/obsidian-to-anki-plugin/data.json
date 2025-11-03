@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "CUSTOM_REGEXPS": {
+      "Basic": "",
+      "Basic (and reversed card)": "",
+      "Basic (optional reversed card)": "",
+      "Basic (type in the answer)": "",
+      "Cloze": "",
+      "Image Occlusion": ""
+    },
+    "FILE_LINK_FIELDS": {
+      "Basic": "Front",
+      "Basic (and reversed card)": "Front",
+      "Basic (optional reversed card)": "Front",
+      "Basic (type in the answer)": "Front",
+      "Cloze": "Text",
+      "Image Occlusion": "Occlusion"
+    },
+    "CONTEXT_FIELDS": {},
+    "FOLDER_DECKS": {
+      "attachments": "",
+      "Obsidian-ghi_nho": "Obsidian-ghi_nho",
+      "Obsidian_to_Anki": "Obsidian_to_Anki"
+    },
+    "FOLDER_TAGS": {
+      "attachments": "",
+      "Obsidian-ghi_nho": "",
+      "Obsidian_to_Anki": ""
+    },
+    "Syntax": {
+      "Begin Note": "START",
+      "End Note": "END",
+      "Begin Inline Note": "STARTI",
+      "End Inline Note": "ENDI",
+      "Target Deck Line": "TARGET DECK",
+      "File Tags Line": "FILE TAGS",
+      "Delete Note Line": "DELETE",
+      "Frozen Fields Line": "FROZEN"
+    },
+    "Defaults": {
+      "Scan Directory": "",
+      "Tag": "Obsidian_to_Anki",
+      "Deck": "Default",
+      "Scheduling Interval": 0,
+      "Add File Link": false,
+      "Add Context": false,
+      "CurlyCloze": true,
+      "CurlyCloze - Highlights to Clozes": false,
+      "ID Comments": true,
+      "Add Obsidian Tags": false
+    },
+    "IGNORED_FILE_GLOBS": [
+      "**/*.excalidraw.md"
+    ]
+  },
+  "Added Media": [],
+  "File Hashes": {
+    "October.md": "801bdfcbcd6deab21179b06eeb1366e1",
+    "Obsidian-ghi_nho/30-10.md": "1399298662a651d1c10394c490cb534c",
+    "30-10.md": "30b4c94eb842c6e7e2cd1294f42bda4d",
+    "29-10.md": "3193a52a2db5cb0573f17f02b4296b62",
+    "23-10.md": "aed2e04cfb9cc12a76677d50404aa344",
+    "2025.md": "63abfeb81141b845abcace3a9990fc1f",
+    "20-10.md": "6c7dc1d36414bb27a83a5d5b51d56350",
+    "13-10.md": "a065ce58e628c4d81c3a82342aaaffdc",
+    "Obsidian-ghi_nho/test-anki.md": "2a279ec45a291955ea398156de250976",
+    "Obsidian_to_Anki/30-10.md": "0eafcc8593902880f94abc3c0c46ffad"
+  },
+  "fields_dict": {
+    "Basic": [
+      "Front",
+      "Back"
+    ],
+    "Basic (and reversed card)": [
+      "Front",
+      "Back"
+    ],
+    "Basic (optional reversed card)": [
+      "Front",
+      "Back",
+      "Add Reverse"
+    ],
+    "Basic (type in the answer)": [
+      "Front",
+      "Back"
+    ],
+    "Cloze": [
+      "Text",
+      "Back Extra"
+    ],
+    "Image Occlusion": [
+      "Occlusion",
+      "Image",
+      "Header",
+      "Back Extra",
+      "Comments"
+    ]
+  }
+}

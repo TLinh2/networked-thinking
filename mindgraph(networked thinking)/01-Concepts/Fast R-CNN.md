@@ -35,7 +35,7 @@ Image → CNN → Feature Map → Region Proposals → RoI Pooling → FC → So
     → Flatten RoI features.  
     → Feed through FC layers to get high-level representations.
 5. **Two outputs per RoI (multitask head):**
-    - **Classification branch:** softmax → probability of object classes (including background).
+    - **Classification branch:** [[Softmax]] → probability of object classes (including background).
     - **Bounding box regression branch:** predict **offsets** to refine box coordinates.
 
 

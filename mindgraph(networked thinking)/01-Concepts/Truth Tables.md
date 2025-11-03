@@ -11,3 +11,7 @@ if **P**(It will rain tomorrow), **Q**(It will snow tomorrow)
 ![[truth-table.png]]
 
 
+
+
+---
+**Tag**: #logic 

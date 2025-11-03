@@ -1,1 +1,0 @@
-A connectionist model means a system built from many simple units and their interaction made this model. (**emergent**)

@@ -1,4 +1,5 @@
 [
   "persistent-graph",
-  "dataview"
+  "dataview",
+  "obsidian-to-anki-plugin"
 ]

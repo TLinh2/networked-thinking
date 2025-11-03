@@ -4,7 +4,7 @@ cssclasses:
 ---
 
 #### The context of its emergence
-At this time (2013), AlexNet(2012) was introduced and drew a great attention from researchers into CNNs.
+At this time (2013), [[AlexNet]](2012) was introduced and drew a great attention from researchers into CNNs.
 But, CNNs now mostly **focused** on **classification**. *BUT* in **detection** and **localization**, they still used SVM + hand-crafted features extraction, (not end-to-end).
 
 So, there is it, **OverFeat**.
@@ -24,11 +24,12 @@ So, there is it, **OverFeat**.
 5. Merge results with **NMS**.  
     👉 Final bounding boxes of detected objects.
 
+![[overfeat.png]]
+
 ---
 #### Related
-[[Deep Learning]],
 [[Convolutional Neural Network|CNN]],
-[[AlexNet]],
+
 [[Yann LeCun]],
 
 

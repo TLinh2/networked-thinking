@@ -26,7 +26,7 @@ Thời kỳ Meiji : Thiên hoàng Minh Trị (1868-?)
 
 
 ### Các cuộc cải cách lớn
-- [[Cải cách Taika]]
+- [[Taike Reform]]
 - [[Cải cách Minh Trị]]
 
 ### Synthetic notes

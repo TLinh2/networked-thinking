@@ -1,4 +1,4 @@
-#cable 
+
 Fiber-optic là đường truyền qua đường cáp quang, với tốc độ nhanh nhất hiện nay qua đường cáp, nó trở thành **mô hình triển khai** phổ biến nhất, rộng rãi nhất.
 
 Có những loại cáp quang như sau :

@@ -8,3 +8,10 @@ w = c_1 v_1 + c_2 v_2
 = \begin{bmatrix} c_1 + 3c_2 \\ 2c_1 + 4c_2 \end{bmatrix}
 $$
 w is column space, and it's also span.
+
+
+***Note***: even one vector can create span, but it's a 1d dimension.
+
+
+---
+**Tag**: #linear-algebra 

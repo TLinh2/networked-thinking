@@ -76,8 +76,4 @@ Because it needs **activation function.**
 There are too many [[Free parameters]], which are not important that we feed to neural networks. Making it more slowly.
 
 
-### Related
-[[Deep Learning]],
-
-
 **Tag**: #deep-learning 

@@ -19,9 +19,19 @@ But, a vector tells you how to go somewhere else.
 #### Characteristic of Vector
 [[Adding]]
 [[Multiply with a scalar]]
-
-
 [[Basis Vector]]
 
 
 [[Linear Combination]]
+
+
+**Tag**: #linear-algebra 
+
+---
+###### Anki
+START
+Cloze
+{Vector} is the {instruction} how to get from the {origin} of the vector to its {tip}.
+Tags: linear-algebra
+<!--ID: 1761817837732-->
+END

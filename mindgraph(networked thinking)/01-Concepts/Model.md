@@ -1,3 +1,8 @@
+---
+cssclasses:
+  - machine-learning
+---
+
 >What is a **model**, in machine learning context ?
 
 First, we intialize random weights - it hasn't learned anything.

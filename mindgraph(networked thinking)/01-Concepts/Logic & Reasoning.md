@@ -28,3 +28,6 @@ Aristotle discarded the specific context (the earth or the rain), and abstracted
 [[Deduction(Suy diễn)]]
 [[Statement]]
 
+
+---
+**Tag**: #logic

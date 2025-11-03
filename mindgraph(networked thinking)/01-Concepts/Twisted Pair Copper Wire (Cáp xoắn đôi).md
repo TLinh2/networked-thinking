@@ -1,4 +1,4 @@
- #cable
+
  ![[twisted-pair-copper-wire.png]]
  >Khi xoắn dây nó có thể giảm nhiễu do từ trường của vật thể khác.
  

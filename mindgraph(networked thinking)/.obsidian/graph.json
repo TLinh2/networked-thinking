@@ -22,44 +22,44 @@
       }
     },
     {
-      "query": "path:\"Self-Learning/Kinh tế (Economics)\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 4592129
-      }
-    },
-    {
-      "query": "path:\"Self-Learning/Triết học\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 4915330
-      }
-    },
-    {
-      "query": "path:\"Self-Learning/Hóa học\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 14329120
-      }
-    },
-    {
       "query": "path:\"03-Projects/LeNet paper\"  ",
       "color": {
         "a": 1,
         "rgb": 6073814
       }
+    },
+    {
+      "query": "tag:#linear-algebra  ",
+      "color": {
+        "a": 1,
+        "rgb": 6053078
+      }
+    },
+    {
+      "query": "tag:#basic-concepts  ",
+      "color": {
+        "a": 1,
+        "rgb": 11361494
+      }
+    },
+    {
+      "query": "tag:#logic  ",
+      "color": {
+        "a": 1,
+        "rgb": 43775
+      }
     }
   ],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": -2.7,
-  "nodeSizeMultiplier": 0.960810810810811,
+  "textFadeMultiplier": -2.4,
+  "nodeSizeMultiplier": 1.04503240509935,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
+  "collapse-forces": false,
   "centerStrength": 0.458419958419958,
-  "repelStrength": 13.5758835758836,
-  "linkStrength": 0.562370062370062,
+  "repelStrength": 12.9734349405313,
+  "linkStrength": 0.40709351185813,
   "linkDistance": 146,
-  "scale": 0.21853823111544884,
+  "scale": 0.45816786144225297,
   "close": true
 }

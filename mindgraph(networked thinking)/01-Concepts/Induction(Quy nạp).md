@@ -2,6 +2,7 @@ Induction (Quy nạp) is the useful method to prove an infinite case is true.
 Idea:
 - Prove the base case ($n=0$ or $n=1$)
 - Then show that if it's true for k then n is true.
+
 For example:
 	Prove that $1 + 2 + 3 + ... + n = \frac{n(n+1)}{2}$ is true.
 	**First**, prove the base case ($n=1$)
@@ -18,3 +19,6 @@ For example:
 			$=\frac{n(n+1)}{2}$
 		There it is.
 
+
+---
+**Tag**: #logic 

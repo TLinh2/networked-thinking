@@ -1,3 +1,7 @@
+Cramer's rule is that when we **change** the vector basis, the **area** made by them **also changed**, and 
+we say it scaled by a **scalar**, and **every area, geometry** in the original will also be scaled by this scalar.
+And we can use Cramer's rule to calculate the **transformed** vector, or the **original** one.
+
 In 2D space, the determinant of two vectors represents the **area of the parallelogram** formed by those vectors.  
 
 For example, with the standard basis vectors  
@@ -7,7 +11,6 @@ the area is:
 $$
 \det\!\Bigg(\begin{bmatrix}1 & 0 \\ 0 & 1\end{bmatrix}\Bigg) = 1
 $$  
-
 ---
 
 Now, suppose we transform the basis vectors:  
@@ -66,7 +69,7 @@ $$\frac{\det\!\Bigg(\begin{bmatrix}x_A & 0 \\ y_A & 1\end{bmatrix}\Bigg))}{\det\
 
 
 #### Related : 
-[[Determinant]],
+
 
 ---
 **Tag**: #linear-algebra 

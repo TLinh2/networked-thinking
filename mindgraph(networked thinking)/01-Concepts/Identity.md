@@ -11,7 +11,7 @@ $$(a+b)^2 = a^2 + 2ab + b^2$$
 
 ---
 #### Related
-[[Linear Algebra]] (People use "**identity**" in linear algebra, and **tautology** is used in logic),
+#linear-algebra (People use "**identity**" in linear algebra, and **tautology** is used in logic),
 
 ---
-**Tag**: 
+**Tag**: #linear-algebra 

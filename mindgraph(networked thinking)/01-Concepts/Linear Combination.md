@@ -18,4 +18,7 @@ w = c_1 v_1 + c_2 v_2
 + c_2 \begin{bmatrix} 3 \\ 4 \end{bmatrix}
 = \begin{bmatrix} c_1 + 3c_2 \\ 2c_1 + 4c_2 \end{bmatrix}
 $$
-All of these linear combinations that the vectors can create is called [[Span]] or [[Column Space]].
+All of these linear combinations that the vectors can create is called **Span** or [[Column Space]].
+
+---
+**Tag**: #linear-algebra 

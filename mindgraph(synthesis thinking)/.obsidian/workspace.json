@@ -20,62 +20,63 @@
             }
           },
           {
-            "id": "a68daf8e2b31b4a3",
+            "id": "e5e312facbd2205a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "October.md",
+                "file": "Initial Synthesis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "October"
+              "title": "Initial Synthesis"
             }
           },
           {
-            "id": "583c27d7aaf582d7",
+            "id": "e9838bbd47906e24",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "13-10.md",
+                "file": "November.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "13-10"
+              "title": "November"
             }
           },
           {
-            "id": "087a039d400c5491",
+            "id": "b5a8e3033717b841",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20-10.md",
+                "file": "00-Daily notes/3-11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20-10"
+              "title": "3-11"
             }
           },
           {
-            "id": "a5c76237551702de",
+            "id": "004e0f548e7259d3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20-10.md",
+                "file": "00-Daily notes/2-11.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20-10"
+              "title": "2-11"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -132,7 +133,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 288.5
   },
   "right": {
     "id": "a20d8a2e5340655b",
@@ -220,12 +221,32 @@
       "bases:Create new base": false
     }
   },
-  "active": "dfd4f4efffb2be55",
+  "active": "b5a8e3033717b841",
   "lastOpenFiles": [
-    "20-10.md",
-    "13-10.md",
+    "00-Daily notes/desktop.ini",
+    "attachments/hand-keypoints.png",
+    "attachments/pose-estimation.png",
+    "Initial Synthesis.md",
+    "00-Daily notes/2-11.md",
+    "00-Daily notes/3-11.md",
+    "November.md",
+    "2025.md",
+    "00-Daily notes/30-10.md",
+    "00-Daily notes/29-10.md",
     "October.md",
-    "Untitled.canvas",
-    "2025.md"
+    "01-Synthesis notes",
+    "00-Daily notes",
+    "00-Daily notes/23-10.md",
+    "31-10.md",
+    "30-10 1.md",
+    "Obsidian-ghi_nho/test-anki.md",
+    "Obsidian_to_Anki",
+    "attachments/pca-variance.mp4",
+    "attachments",
+    "New folder",
+    "attachments/pca-visualization.png",
+    "00-Daily notes/13-10.md",
+    "00-Daily notes/20-10.md",
+    "Untitled.canvas"
   ]
 }

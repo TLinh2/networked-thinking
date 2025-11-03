@@ -11,4 +11,4 @@ Support Vector Machine (SVM) was invented by Vladimir N. Vapnik and Alexey Ya. C
 
 ### Related
 
-**Tag**: #traditional-ML
+**Tag**: 

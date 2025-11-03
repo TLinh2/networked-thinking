@@ -11,3 +11,7 @@ $$ I_{3} = \begin{bmatrix}
 0 & 1 & 0 \\
 0 & 0 & 1
 \end{bmatrix} $$
+
+---
+#### Related,
+[[Matrix]]

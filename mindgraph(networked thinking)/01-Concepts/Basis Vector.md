@@ -28,3 +28,6 @@ Với $\mathbb{R}^3$:
 $$
 e_1 = (1,0,0), \quad e_2 = (0,1,0), \quad e_3 = (0,0,1)
 $$
+
+---
+**Tag**: #linear-algebra 

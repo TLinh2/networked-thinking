@@ -14,3 +14,5 @@ Others like,
 	Open the door (order).
 	Can I kiss you? (question).
 are not statement.
+
+**Tag**: #logic 

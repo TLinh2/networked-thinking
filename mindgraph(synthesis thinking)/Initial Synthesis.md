@@ -1,3 +1,5 @@
+#curiosity #competition
+
 > Động lực lớn nhất để đưa con người từ vượn trở trở thành loài có trí thông minh, thượng đẳng, từ hoang dã trở nên văn minh là gì? Là *sự tò mò* hay *cạnh tranh*?  
 
 ### Tò mò và cạnh tranh
@@ -36,14 +38,6 @@ Nghĩa là:
 
 => Như vậy, **tò mò** là thứ khai sinh ra triết học, còn **cạnh tranh** là thứ kích thích phát triển, giúp cho nó trở nên lớn mạnh hơn.
 
-Ngoài ra có một khái niệm là phản tư ([[Reflective thinking]]) đó là tập trung vào nội tâm thay vì bên ngoài.
-
-
-> Tại sao Toán học khó đến thế? Tại sao khi nhìn những công thức, con số, định nghĩa thì ta cảm thấy rất khó hiểu trong khi nhìn những hình vẽ, visualization thì chúng ta lại cảm thấy chúng đơn giản hơn nhiều?
-
-- Trước hết cần hiểu Toán học là gì? Toán học vứt hết đi những thứ khác chỉ giữ lại **khung xương logic**, chính vì vậy mà những người chưa quen cảm thấy hơi khó khi mới bắt đầu.
-- Bộ não của con người, của chúng ta đã tiến hóa hàng vạn năm và quen với việc sống trong không gian, hình ảnh. Việc xử lý hình ảnh trở nên đơn giản hơn nhiều so với việc xử lý một mớ bòng bong trong đầu.
-
 > Tại sao khi chúng ta muốn hiểu bên trong thì phải hiểu bên ngoài (hiểu được bản thân nhờ việc giao lưu, tiếp xúc với người khác)? Và tại sao nếu chúng ta muốn hiểu thế giới bên ngoài thì lại phải quay vào trong (muốn hiểu được cảm xúc của người khác phải hiểu được cảm xúc của mình?
 
 - Muốn hiểu bên trong phải hiểu bên ngoài
@@ -57,4 +51,3 @@ Ngoài ra có một khái niệm là phản tư ([[Reflective thinking]]) đó l
 	Một vấn đề có rất nhiều góc nhìn, quan điểm. Chỉ khi nào chúng ta thoát ra khỏi định kiến, cảm xúc cá nhân thì chúng ta mới có thể hiểu được bản chất của vấn đề qua góc nhìn đa chiều. Nếu không thì chỉ mãi bị dắt mũi mà thôi.
 
 
-**Tag**: #hub 

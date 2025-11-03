@@ -1,3 +1,4 @@
+#linear-algebra 
 First, A transformation is simply a **function**.
 And a transformation which is regarded as linear transformation when :
 - Lines remain lines.
@@ -10,12 +11,13 @@ A transformation T is said to be linear if the following two properties are true
 2. $T(\vec{u} + \vec{v}) = T(\vec{u}) + T(\vec{v})$
 
 For example, remember when define a vector $\vec{v}\begin{bmatrix}1 \\ 2\end{bmatrix}$ . What does it mean?
+
 It means $\vec{v}=1.\begin{bmatrix}1 \\ 0\end{bmatrix}+2.\begin{bmatrix}0 \\ 1\end{bmatrix}$ since we take $\begin{bmatrix}1 \\ 0\end{bmatrix}$ and $\begin{bmatrix}0 \\ 1\end{bmatrix}$ as two basis vector in 2d dimensional space.
 If for some reasons, you don't like these basis vectors anymore, and now new vectors are,
 $\begin{bmatrix}1 \\ 0\end{bmatrix}$ -> $\begin{bmatrix}1 \\ -2\end{bmatrix}$
 $\begin{bmatrix}0 \\ 1\end{bmatrix}$ -> $\begin{bmatrix}3 \\ 4\end{bmatrix}$
 
-> So what is the new position of $\vec{v}$? Or what are new positions of all vector (or in this case, you can think of it as points) in this new basis vector space? Is there a function that can take input old position and output is new position?
+> So what is the new position of $\vec{v}$? Or what are **new** positions of **all** vector (or in this case, you can think of it as points) in this new basis vector space? Is there a function that can take input **old** position and output is **new** position?
 
 The new position of $\vec{v}$ is $\vec{v}=1.\begin{bmatrix}1 \\ -2\end{bmatrix}+2.\begin{bmatrix}3 \\ 4\end{bmatrix}=\begin{bmatrix}7 \\ 6\end{bmatrix}$ 
 Or the new postions of all points are $x.\begin{bmatrix}1 \\ -2\end{bmatrix}+y.\begin{bmatrix}3 \\ 4\end{bmatrix}$ 
@@ -27,7 +29,7 @@ And, they combine two basis vectors into $$
 -2 & 4
 \end{bmatrix}
 $$
-This is called a **Matrix**.
+This is called a **Matrix**. So basically, **Linear Transformation** is **Matrix**, but a matrix is not always **linear transformation**.
 In general,
 $$
 L(\vec{v})=
@@ -44,4 +46,3 @@ We can plug any old positions(x, y) into this formula and get the new postions i
 
 
 ---
-**Tag**: 

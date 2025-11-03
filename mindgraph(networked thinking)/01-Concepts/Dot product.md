@@ -7,4 +7,4 @@ So we can definite dot product is the one that measure the similarity of directi
 
 
 ---
-**Tag**: #linear-algebra
+**Tag**: #linear-algebra 

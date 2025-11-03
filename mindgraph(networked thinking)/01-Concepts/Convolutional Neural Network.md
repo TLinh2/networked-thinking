@@ -4,7 +4,6 @@ aliases:
 cssclasses:
   - machine-learning
 ---
-
 A way to renovate Neural Network.
 Neural Network has disadvantages, too many [[Free parameters]] are put into it. Make it not optimized. So here is it, CNN.
 

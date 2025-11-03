@@ -4,4 +4,5 @@ And every vectors in the set become **vector zero**.
 Note that: The space will **always** be collapse into **lower** dimensions.
 
 
-> What if 
+---
+**Tag**: #linear-algebra 

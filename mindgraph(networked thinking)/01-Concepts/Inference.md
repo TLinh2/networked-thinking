@@ -13,3 +13,11 @@ It is the process that we use to evaluate model, after training, based on the re
 
 ---
 **Tag**: 
+
+###### Anki
+START
+Cloze
+{Inference} is the process that the model {predict} the {results} based on what it learned.
+Tags: machine-learning
+<!--ID: 1761819862146-->
+END

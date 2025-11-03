@@ -5,3 +5,7 @@ Because in this matrix, $\begin{bmatrix}0 & 2 \\1 & 0\end{bmatrix}$ linear trans
 But in that matrix $\begin{bmatrix}0 & 2 \\0 & 1\end{bmatrix}$, the dimension is squished into **one** dimension (**one** line) so it has a rank of **one**.
 That's rank.
 $\begin{bmatrix}0 & 2 \\0 & 1\end{bmatrix}$ is a matrix has **Full rank**.
+
+
+---
+**Tag**: #linear-algebra 

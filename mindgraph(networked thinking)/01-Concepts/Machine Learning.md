@@ -54,7 +54,6 @@ And because of that, it is **non-linear**.
 
 ### Subfields
 [[Deep Learning]]
-[[Traditional Machine Learning]]
 
 
 ### Related Concepts

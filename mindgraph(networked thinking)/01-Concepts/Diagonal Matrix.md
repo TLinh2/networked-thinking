@@ -4,7 +4,8 @@ If they are 1, it is called [[Identity matrix]].
 
 #### Related
 [[Identity matrix]],
+[[Matrix]],
 
 
-
-**Tag**: 
+---
+**Tag**:  

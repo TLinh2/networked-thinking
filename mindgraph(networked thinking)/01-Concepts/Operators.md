@@ -1,4 +1,4 @@
-Operators is symbols in math. It is a special kind of function. There are many ways to classify operator: by **number of operands**(unary, binary), by **role**, by **domain**. 
+Operators is symbols in math. It is a special kind of [[Function]]. There are many ways to classify operator: by **number of operands**(unary, binary), by **role**, by **domain**. 
 
 For example, by **domain**,
 - *Arithmetic* operators : $+, ; -, ; \times, ; \div$
@@ -18,5 +18,5 @@ $\text{+ is just a function: }\mathbb{R} \times \mathbb{R} \to \mathbb{R}$
  **Logical** operator $\land$
 $\land\text{ }$$\text{ is just a function: }$**{T, F} $\times$ {T, F} $\to$ {T, F}**
 
-## Related
-[[Function]],
+---
+**Tag**: #basic-concepts

@@ -7,3 +7,5 @@ $P \land \text{(a tautology)} \;\text{is equivalent to}\; P$
 $P \lor \text{(a tautology)} \;\text{is a tautology}$  
 $\neg \text{(a tautology)} \;\text{is a contradiction}$
 
+---
+**Tag**: #logic 

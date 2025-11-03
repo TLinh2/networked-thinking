@@ -7,8 +7,6 @@ Computer science là lĩnh vực nghiên cứu về lý thuyết, thuật toán,
         
 - [[Computer Architecture]]
     
-- [[Computer Networking]]
-    
 - [[Software]]
 
 👤 **People**
@@ -19,4 +17,4 @@ Computer science là lĩnh vực nghiên cứu về lý thuyết, thuật toán,
     
 
 🏷 **Tags**  
- #hub
+

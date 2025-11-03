@@ -1,3 +1,4 @@
+#linear-algebra
 **Determinant**(det) of **2** vectors such as $$
 \begin{bmatrix}
 1 & 3 \\
@@ -36,5 +37,4 @@ $\det \begin{bmatrix} a & c \\ b & d \end{bmatrix} = ad - bc$
 
 
 
----
-**Tag**: 
+

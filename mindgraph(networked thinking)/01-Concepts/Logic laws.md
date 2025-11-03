@@ -25,3 +25,5 @@ $P \land (P \lor Q) \; \text{is equivalent to} \; P$
 ### Double Negation law
 $\neg\neg P \; \text{is equivalent to} \; P$
 
+---
+**Tag**: #logic 
