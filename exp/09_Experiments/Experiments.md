@@ -1,0 +1,8 @@
+[[exp-001_C-vs-Python]]
+[[exp-002_DFT(1)]]
+[[exp-003_vectorization]]
+[[exp-004_logistic-regression]]
+[[exp-005_DFT(2)]]
+[[exp-006_temp-sensor]]
+[[exp-007_law-of-large-numbers]]
+[[exp-008_birthday-problem]]

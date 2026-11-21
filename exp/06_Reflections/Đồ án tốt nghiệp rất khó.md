@@ -1,0 +1,2 @@
+26/07:
+	Tôi cảm thấy căng thẳng nặng nề. Có lẽ vì lo sợ nên tôi không còn muốn làm bất cứ cái gì nữa. Tôi sợ đồ án mình làm không tốt, tôi sợ mình không bảo vệ được, tôi sợ mình bị đánh giá thấp bởi thầy Thành, thầy Minh. Dự án thì tôi càng làm càng thấy mơ hồ, có rất nhiều thứ tôi chưa biết mà thời gian càng ngày càng siết chặt lại. Càng nặng nề hơn nữa khi tôi đang gánh một mình. 

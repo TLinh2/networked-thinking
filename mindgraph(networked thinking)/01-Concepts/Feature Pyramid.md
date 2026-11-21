@@ -15,7 +15,7 @@ But here is how it works.
 3. Apply a **sliding window** to scan the extracted feature map.
     
 4. Repeat step 2 multiple times.
-    
+
 
 Now, even if a person covers the whole input image (1920×1080), the feature map becomes smaller and smaller, and the **sliding window** (still fixed in size) can scan that person.
 

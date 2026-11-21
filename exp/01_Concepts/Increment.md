@@ -1,0 +1,1 @@
+Là một special **instruction** trong kiến trúc máy tính, nó cho phép CPU thực hiện +1 nhanh hơn so với instruction **Add**.

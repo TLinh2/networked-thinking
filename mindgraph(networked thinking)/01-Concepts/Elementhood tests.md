@@ -1,6 +1,6 @@
 Element hood is a way to describe an infinite set, for example
-B = {x | x is a prime number}. 
-***x is a prime number*** is elementhood test, we can check whether y (**free** variable) if it tests this test or not. In this case, x is **dummy/bound** variable.
+B = $y\in{\{x |x\text{ is a prime number}}\}$ .
+***x is a prime number*** is elementhood test, we can check whether y (**free** variable) if it passes this test or not. In this case, x is **dummy/bound** variable.
 
 Another example,
 $y \in \{\, x \mid x^2 < 9 \,\}$

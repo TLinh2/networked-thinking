@@ -7,7 +7,7 @@ $$
 A \vec{v} = \lambda \vec{v}
 $$
 We say, when applying a linear transformation ($A$) to $\vec{v}$, $\vec{v}$ just gets scaled by $\lambda$.
-And for convience in mathematics, we write it under this form (because $A$ (a matrix) $= \lambda$ (a scalar) will be so confusing)
+And for convenience in mathematics, we write it under this form (because $A$ (a matrix) $= \lambda$ (a scalar) will be so confusing)
 $$
 (A - \lambda I)\vec{v} = \vec{0}
 $$

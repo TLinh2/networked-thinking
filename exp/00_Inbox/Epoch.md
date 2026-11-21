@@ -1,0 +1,2 @@
+Mỗi epoch là mỗi lần model lặp qua toàn bộ dữ liệu, vậy tại sao cần nhiều epoch đến thế?
+Có phải vì cơ chế learning rate + gradient descent, tức là mỗi epoch tôi sẽ xuống một tí, nên cần rất nhiều epochs để tìm đáy, có phải vậy không?

@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "647fa9f8f530bcdb",
+            "id": "45d667e30b85c1bf",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -20,31 +20,73 @@
             }
           },
           {
-            "id": "3663c86b61c017d9",
+            "id": "d26efc6266c2af01",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Marxist-Leninist philosophy.md",
+                "file": "01-Concepts/Matrix.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Marxist-Leninist philosophy"
+              "title": "Matrix"
             }
           },
           {
-            "id": "4b31ce83695ba9ad",
+            "id": "4ca18a9698ff090d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Concepts/OverFeat.md",
+                "file": "01-Concepts/Vector.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OverFeat"
+              "title": "Vector"
+            }
+          },
+          {
+            "id": "c74c18348c5394d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/Logic laws.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Logic laws"
+            }
+          },
+          {
+            "id": "98cb6e2c81165bbc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/Linear Transformation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linear Transformation"
+            }
+          },
+          {
+            "id": "9a845f6b173a815d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Concepts/Dot product.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dot product"
             }
           }
         ]
@@ -67,7 +109,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -79,7 +123,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#traditional-ML",
+                "query": "element",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -193,42 +237,45 @@
       "obsidian-to-anki-plugin:Obsidian_to_Anki - Scan Vault": false
     }
   },
-  "active": "647fa9f8f530bcdb",
+  "active": "45d667e30b85c1bf",
   "lastOpenFiles": [
-    "01-Concepts/Algorithms.md",
-    "01-Concepts/OverFeat.md",
-    "Marxist-Leninist philosophy.md",
-    "03-Projects/Triết học Mác Lênin/Marxist-Leninist.md",
-    "01-Concepts/Synthesis unknowned.md",
-    "01-Concepts/Image Pyramid.md",
-    "attachments/overfeat.png",
-    "01-Concepts/Inference.md",
-    "03-Projects/LeNet paper/Connectionist.md",
-    "03-Projects/LeNet paper/LeNet paper.md",
+    "01-Concepts/Logic laws.md",
+    "01-Concepts/Matrix.md",
     "01-Concepts/Vector.md",
-    "01-Concepts/Convolutional Neural Network.md",
-    "01-Concepts/Machine Learning.md",
-    "01-Concepts/Neural Network.md",
-    "01-Concepts/AlexNet.md",
-    "01-Concepts/Deep Learning.md",
-    "01-Concepts/Traditional Machine Learning.md",
-    "01-Concepts/Support Vector Machine.md",
-    "01-Concepts/Free parameters.md",
-    "01-Concepts/Model.md",
-    "01-Concepts/Samurai.md",
-    "01-Concepts/Taike Reform.md",
-    "01-Concepts/Tuyến cáp quang Việt Nam.md",
-    "01-Concepts/Computer.md",
+    "01-Concepts/Column Space.md",
+    "01-Concepts/Linear Combination.md",
+    "01-Concepts/If-then connective.md",
+    "01-Concepts/Deduction(Suy diễn).md",
+    "01-Concepts/Linear Transformation.md",
+    "01-Concepts/Elementhood tests.md",
+    "01-Concepts/Dot product.md",
+    "01-Concepts/Multiply with a scalar.md",
+    "03-Projects/LeNet paper/desktop.ini",
+    "Templates/desktop.ini",
+    "03-Projects/desktop.ini",
+    "04-Synthesis/desktop.ini",
+    "01-Concepts/desktop.ini",
+    "01-Concepts/Logic & Reasoning.md",
+    "01-Concepts/FFT (Fast Fourier Transform).md",
+    "01-Concepts/Tụ điện (Capacitor).md",
+    "01-Concepts/Induction(Quy nạp).md",
+    "01-Concepts/Statement.md",
+    "01-Concepts/Ô tô.md",
+    "Cache.md",
     "01-Concepts/Computer Architecture.md",
-    "01-Concepts/Internet Connection.md",
-    "01-Concepts/Modem dial-up Internet.md",
+    "01-Concepts/Feature Pyramid.md",
+    "01-Concepts/Image Pyramid.md",
+    "01-Concepts/Eigenvector.md",
+    "01-Concepts/Eigenvalue.md",
+    "01-Concepts/Batch and Online Learning.md",
+    "01-Concepts/AlexNet.md",
+    "01-Concepts/OverFeat.md",
+    "attachments/overfeat.png",
     "04-Synthesis",
     "attachments/ainu.png",
     "attachments/median-vs-average.png",
     "attachments/academy.png",
     "03-Projects/Triết học Mác Lênin/desktop.ini",
-    "03-Projects/LeNet paper/desktop.ini",
-    "Templates/desktop.ini",
     "attachments/IoU-formula.png",
     "attachments/IoU.png",
     "attachments/IoU.png",
@@ -239,9 +286,6 @@
     "attachments/axial-tilt.png",
     "attachments/climate-zones.png",
     "03-Projects/Triết học Mác Lênin",
-    "03-Projects/LeNet paper",
-    "Untitled.base",
-    "attachments/null-space-no-eigenvector.mp4",
     "Self-Learning/Computer/Artifictial Intelligence/Machine Learning/Supervised learning/Untitled.canvas",
     "Untitled 1.canvas"
   ]

@@ -1,0 +1,1 @@
+Tiếp tuyến của parabol để làm gì, tại một điểm nằm trên parabol, thì tiếp tuyến tại điểm đó để làm gì?

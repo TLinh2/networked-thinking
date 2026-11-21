@@ -1,0 +1,1 @@
+là AI có thể suy luận logic, lập kế hoạch cho nhiều bước chứ không chỉ dự đoán bước tiếp theo.

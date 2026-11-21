@@ -1,0 +1,2 @@
+#os
+An instruction is called a trap instrucion when it makes CPU switch to **kernel** mode and by this, it can execute syscall (like accessing I/O, ...) which in user mode it has **no** access. And after all, it returns CPU to **user** mode.

@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "vector",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -60,6 +60,6 @@
   "repelStrength": 12.9734349405313,
   "linkStrength": 0.40709351185813,
   "linkDistance": 146,
-  "scale": 0.45816786144225297,
+  "scale": 0.04972021947576011,
   "close": true
 }

@@ -18,65 +18,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "e5e312facbd2205a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Initial Synthesis.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Initial Synthesis"
-            }
-          },
-          {
-            "id": "e9838bbd47906e24",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "November.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "November"
-            }
-          },
-          {
-            "id": "b5a8e3033717b841",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00-Daily notes/3-11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3-11"
-            }
-          },
-          {
-            "id": "004e0f548e7259d3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00-Daily notes/2-11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2-11"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -108,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "if-th",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -129,7 +72,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -221,32 +165,54 @@
       "bases:Create new base": false
     }
   },
-  "active": "b5a8e3033717b841",
+  "active": "49758b4b805df689",
   "lastOpenFiles": [
-    "00-Daily notes/desktop.ini",
-    "attachments/hand-keypoints.png",
-    "attachments/pose-estimation.png",
+    "1-20.md",
+    "00-Daily notes/12-9.md",
+    "1-19.md",
+    "00-Daily notes/10-13.md",
+    "00-Daily notes/11-2.md",
+    "00-Daily notes/10-23.md",
+    "1-14.md",
+    "big-data-pipeline.png",
+    "02-Uncompleted notes/1-3.md",
+    "1-7.md",
+    "Unclear concepts.md",
+    "1-12.md",
+    "attachments/torch-tensor-diagram.png",
+    "Pasted image 20260112085912.png",
+    "00-Daily notes/12-10.md",
+    "02-Uncompleted notes/desktop.ini",
+    "attachments/desktop.ini",
+    "attachments/main-start-linker.png",
+    "1-6.md",
+    "00-Daily notes/12-8.md",
+    "Jan-2026.md",
+    "2025/December.md",
+    "00-Daily notes/10-29.md",
     "Initial Synthesis.md",
-    "00-Daily notes/2-11.md",
-    "00-Daily notes/3-11.md",
-    "November.md",
-    "2025.md",
-    "00-Daily notes/30-10.md",
-    "00-Daily notes/29-10.md",
-    "October.md",
+    "2025",
+    "2025/2025.md",
+    "00-Daily notes/12-22.md",
+    "12-15.md",
+    "02-Uncompleted notes",
+    "00-Daily notes/1-2.md",
+    "attachments/nominal-data.png",
+    "00-Daily notes/12-11.md",
+    "Pasted image 20251210113046.png",
+    "attachments/visualization-of-LLVM.png",
+    "attachments/example-of-LLVM-IR.png",
+    "Pasted image 20251210101508.png",
+    "attachments/compilation-system.png",
+    "00-Daily notes/11-25.md",
+    "00-Daily notes/11-3.md",
+    "00-Daily notes/11-6.md",
+    "00-Daily notes/desktop.ini",
+    "01-Synthesis notes/desktop.ini",
     "01-Synthesis notes",
     "00-Daily notes",
-    "00-Daily notes/23-10.md",
-    "31-10.md",
-    "30-10 1.md",
-    "Obsidian-ghi_nho/test-anki.md",
     "Obsidian_to_Anki",
     "attachments/pca-variance.mp4",
-    "attachments",
-    "New folder",
-    "attachments/pca-visualization.png",
-    "00-Daily notes/13-10.md",
-    "00-Daily notes/20-10.md",
     "Untitled.canvas"
   ]
 }
